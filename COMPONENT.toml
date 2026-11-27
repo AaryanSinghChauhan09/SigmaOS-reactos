@@ -1,0 +1,5 @@
+[component]
+name = "SigmaOS-reactos"
+version = "0.1.0"
+category = "dos"
+description = "ReactOS compatibility runtime for SigmaOS"
