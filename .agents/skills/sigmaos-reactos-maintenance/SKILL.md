@@ -1,6 +1,6 @@
 ---
 name: sigmaos-reactos-maintenance
-description: Maintain SigmaOS-reactos (system): ReactOS compatibility runtime for SigmaOS
+description: "Maintain SigmaOS-reactos (system): ReactOS compatibility runtime for SigmaOS"
 ---
 
 # SigmaOS-reactos Maintenance & Parity Skill
