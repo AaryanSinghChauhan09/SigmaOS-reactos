@@ -16,6 +16,6 @@ GPL-3.0-or-later
 
 Related SigmaOS **dos** repositories:
 
-- [SigmaOS-basic](../SigmaOS-basic/README.md) — BASIC interpreter and legacy program runner for SigmaOS
-- [SigmaOS-freedos](../SigmaOS-freedos/README.md) — FreeDOS compatibility environment for SigmaOS
-- [SigmaOS-ms-dos](../SigmaOS-ms-dos/README.md) — MS-DOS legacy runtime compatibility layer for SigmaOS
+- [SigmaOS-basic](https://github.com/AaryanSinghChauhan09/SigmaOS-basic) — BASIC interpreter and legacy program runner for SigmaOS
+- [SigmaOS-freedos](https://github.com/AaryanSinghChauhan09/SigmaOS-freedos) — FreeDOS compatibility environment for SigmaOS
+- [SigmaOS-ms-dos](https://github.com/AaryanSinghChauhan09/SigmaOS-ms-dos) — MS-DOS legacy runtime compatibility layer for SigmaOS
